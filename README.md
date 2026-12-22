@@ -47,9 +47,9 @@ Currently deepening my knowledge in **backend architecture, distributed systems,
 ### Backend Engineering
 <div align="center">
 
-[![Backend](https://skillicons.dev/icons?i=cs,dotnet,php,laravel,go,fastapi&theme=dark&perline=6)](https://skillicons.dev)
+[![Backend](https://skillicons.dev/icons?i=cs,dotnet,php,laravel,go,fastapi,rust&theme=dark&perline=7)](https://skillicons.dev)
 
-`C# · ASP.NET Core · PHP · Laravel · Go · FastAPI`
+`C# · ASP.NET Core · PHP · Laravel · Go · FastAPI · Rust `
 
 </div>
 
